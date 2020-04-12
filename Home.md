@@ -1,7 +1,7 @@
 # Welcome to the log4j-s3-search wiki!
 
 ## Release 2.5.0
-Support for [Microsoft's Azure Blob Storage](https://docs.microsoft.com/en-us/azure/storage/blobs/) is added as of **Release 2.5.0** (April 12, 2020). The corresponding versions in [MVN Repository](https://mvnrepository.com/search?q=therealvan) should be available shortly.
+Support for [Microsoft's Azure Blob Storage](https://docs.microsoft.com/en-us/azure/storage/blobs/) is added as of **Release 2.5.0** (April 12, 2020). The corresponding versions of the packages in [MVN Repository](https://mvnrepository.com/search?q=therealvan) should be available shortly.
 
 While working on 2.5.0, I saw some opportunities for refactoring some code and went ahead with it. Unless you actually subclassed something in the modules, the changes should be non-breaking. That's why I didn't bump up to 3.0.0.
 
