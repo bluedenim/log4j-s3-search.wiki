@@ -10,5 +10,5 @@ Also: I found that [v 12.x](http://azure.github.io/azure-sdk-for-java/) of the A
 ## Next up
 The next storage service on my list is [Google's Cloud Storage](https://cloud.google.com/storage/). 
 
-I'm reading up on the platform now. I hope it was as easy as Azure.
+I'm reading up on the platform now. I hope it will be as easy as Azure.
 
