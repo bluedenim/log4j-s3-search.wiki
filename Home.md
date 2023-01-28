@@ -1,5 +1,8 @@
 # Welcome to the log4j-s3-search wiki!
 
+## Release 4.0.0
+A security debacle with Log4j shook the Java world. As a consequence, I've dropped Log4j 1.x support and created release 4.x. All future work will be based on 4.x+.
+
 ## Release 2.6.0
 [Google's Cloud Storage](https://cloud.google.com/storage/) is now also supported!
 
